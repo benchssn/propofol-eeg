@@ -1,0 +1,12 @@
+# data is large and downloadable on demand
+data/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# os
+.DS_Store
+Thumbs.db
